@@ -18,3 +18,7 @@ Układ jest roboczy i nie stanowi kopii aktualnego waves.com. Oferta, opisy, ory
 ## Edycja
 
 Pliki HTML można edytować bezpośrednio. `build.py` jest generatorem początkowych podstron; jego ponowne uruchomienie nadpisuje HTML. Dalsze zmiany treści należy wprowadzać w generatorze albo zrezygnować z ponownego generowania. Style: `assets/site.css`, zachowanie: `assets/site.js`.
+
+## Docelowy kierunek
+
+Polska lokalizacja oryginalnego serwisu WAVES, ze zdjęciami i układem 1:1, skupiona na Live Sound i Hardware, bez cen. Obecny prototyp nie jest zaakceptowanym projektem graficznym. Szczegóły: [ZAKRES-WAVES.md](ZAKRES-WAVES.md).
